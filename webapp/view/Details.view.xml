@@ -1,0 +1,34 @@
+<mvc:View controllerName="mrg.strada.controller.Details"
+  xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core"
+  xmlns="sap.m" displayBlock="true"
+  core:require="{
+    formatter: 'mrg/strada/model/formatter'
+  }">
+
+  <Page id="pageDetail" title="Details" showNavButton="true" navButtonPress="onBackNav">
+    <content>
+      <layout:SimpleForm xmlns:layout="sap.ui.layout.form" editable="false" labelSpanL="4" columnsM="1" columnsL="2">
+        <Label text="Product ID"/>
+        <Text text="{Northwind>ProductID}"/>
+        <Label text="Product Name"/>
+        <Text text="{Northwind>ProductName}"/>
+        <Label text="Supplier ID"/>
+        <Text text="{Northwind>SupplierID}"/>
+        <Label text="Category ID"/>
+        <Text text="{Northwind>CategoryID}"/>
+        <Label text="Quantity Per Unit"/>
+        <Text text="{Northwind>QuantityPerUnit}"/>
+        <Label text="Unit Price"/>
+        <Text text="{Northwind>UnitPrice}"/>
+        <Label text="Units In Stock"/>
+        <Text text="{Northwind>UnitsInStock}"/>
+        <Label text="Units On Order"/>
+        <Text text="{Northwind>UnitsOnOrder}"/>
+        <Label text="Reorder Level"/>
+        <Text text="{Northwind>ReorderLevel}"/>
+        <Label text="Discontinued"/>
+        <Text text="{= ${Northwind>Discontinued} ? 'Yes' : 'No'}"/>
+      </layout:SimpleForm>
+    </content>
+  </Page>
+</mvc:View>

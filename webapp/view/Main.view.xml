@@ -1,0 +1,13 @@
+<mvc:View controllerName="mrg.strada.controller.Main" displayBlock="true"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns:core="sap.ui.core"
+	xmlns:table="sap.ui.table" core:require="{
+		formatter: 'mrg/strada/model/formatter'
+	}">
+	<List id="orderList" headerText="Orders" items="{Northwind>/Order_Details}">
+		<StandardListItem id="listItemTemplate" title="Order ID: {Northwind>OrderID}" 
+		                  description="Product ID: {Northwind>ProductID}"
+											type="Navigation" press="onNavToDetail"></StandardListItem>
+	</List>
+</mvc:View> 
